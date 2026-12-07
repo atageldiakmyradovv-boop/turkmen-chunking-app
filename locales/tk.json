@@ -23,5 +23,12 @@
   "language": "Dil",
   "back": "Yza",
   "watchFirst": "Ilki gysga klipi gör, soňra replikasi öwren.",
-  "chooseChunk": "Dogry öbegi saýla"
+  "chooseChunk": "Dogry öbegi saýla",
+  "chooseMeaning": "Dogry manyny saýla",
+  "sentence": "Sözlemi öbeklerden düz",
+  "selected": "Saýlananlar",
+  "lessonDone": "Sapak tamamlandy!",
+  "noLives": "Dil güýjüň gutardy. Soňrak gaýtadan synanyş.",
+  "everydayShort": "Gündelik",
+  "moviesShort": "Filmler"
 }
