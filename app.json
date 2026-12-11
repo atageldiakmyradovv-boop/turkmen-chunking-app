@@ -9,6 +9,10 @@
     "splash": { "backgroundColor": "#FFF9F0" },
     "ios": { "supportsTablet": true, "bundleIdentifier": "com.sozle.chunking" },
     "android": { "package": "com.sozle.chunking", "adaptiveIcon": { "backgroundColor": "#FFF9F0" } },
-    "plugins": ["expo-av", "expo-font"]
+    "plugins": ["expo-av", "expo-font"],"extra": {
+  "eas": {
+    "projectId": "<project-id>"
+  }
+}
   }
 }
