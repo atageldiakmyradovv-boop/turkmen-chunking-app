@@ -11,7 +11,7 @@
     "android": { "package": "com.sozle.chunking", "adaptiveIcon": { "backgroundColor": "#FFF9F0" } },
     "plugins": ["expo-av", "expo-font"],"extra": {
   "eas": {
-    "projectId": "<project-id>"
+    "projectId": "<5b2d5cb9-852c-41f9-a621-cc7012306c61>"
   }
 }
   }
