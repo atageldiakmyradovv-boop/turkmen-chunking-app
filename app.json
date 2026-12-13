@@ -10,7 +10,15 @@
     "splash": { "backgroundColor": "#FFF9F0" },
     "ios": { "supportsTablet": true, "bundleIdentifier": "com.sozle.chunking" },
     "android": { "package": "com.sozle.chunking", "adaptiveIcon": { "backgroundColor": "#FFF9F0" } },
-    "plugins": ["expo-av", "expo-font"],"extra": {
+    plugins": [
+  "expo-av",
+  "expo-font",
+  [
+    "expo-build-properties",
+    {
+      "android": {
+        "kotlinVersion": "1.9.25",
+        "extra": {
   "eas": {
     "projectId": "5b2d5cb9-852c-41f9-a621-cc7012306c61"
   }
